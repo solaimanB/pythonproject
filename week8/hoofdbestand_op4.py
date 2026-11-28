@@ -7,10 +7,7 @@ def lijst():
      Klant(4, "Ashraf", "06563456788"),
      Klant(5, "Wouter", "06123346788"),
   ]
-if __name__ == "__main__":
- klanten = lijst()
+klanten = lijst()
 
- for klant in klanten:
+for klant in klanten:
   print(klant)
-#dit zorgt ervoor dat de code alleen word uitgevoerd als we dit bestand draaien
-#en niet wanneer het van uit een ander bestand word geïmporteerd
